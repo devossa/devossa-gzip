@@ -17,7 +17,7 @@ The decompressor comes first, because it can be tested against files produced by
 
 ### Decompression
 
-- [ ] Gzip header and trailer parsing
+- [x] Gzip header and trailer parsing
 - [ ] Bit reader
 - [ ] Stored blocks
 - [ ] Fixed Huffman blocks
